@@ -14,7 +14,7 @@ APIFY_TOKEN = os.environ.get("APIFY_TOKEN")
 if not APIFY_TOKEN:
     sys.exit("APIFY_TOKEN missing from .env")
 
-VAULT_OUTPUT_DIR = Path("/Users/Zlatismac/Desktop/my-second-brain/competitors")
+VAULT_OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "./output"))
 
 USERNAMES = [
     "liambuilds.ai",
